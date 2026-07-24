@@ -1,0 +1,6 @@
+5
+asif 1 90
+rakib 2 90
+sakib 60 85
+bijoy 23 85
+raima 5 33

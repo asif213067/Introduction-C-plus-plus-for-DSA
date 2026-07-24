@@ -1,0 +1,24 @@
+#include <bits/stdc++.h>
+using namespace std;
+int main()
+{
+    string s = "Hello World";
+    // for(int i = 0; i < s.size(); i++)
+    // {
+    //     cout << s[i] << endl;
+    // }
+
+    // for(string:: iterator it = s.begin(); it < s.end(); it++)
+    // {
+    //     cout << *it << endl;
+    // }
+    for (auto it = s.begin(); it < s.end(); it++)  // string:: iterator == auto
+    {
+        cout << *it << endl;
+    }
+
+    cout << *s.begin() << endl;     //  pointer to the first element
+    cout << *(s.end() - 1) << endl; // pointer to the next element after the last element of the string
+
+    return 0;
+}
